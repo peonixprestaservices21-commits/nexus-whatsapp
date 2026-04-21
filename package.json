@@ -1,0 +1,21 @@
+﻿{
+  "name": "nexus-whatsapp",
+  "version": "1.0.0",
+  "description": "NEXUS Bot WhatsApp Unifie Senegal",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "build": "npm install"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "uuid": "^9.0.0",
+    "node-fetch": "^2.7.0",
+    "@anthropic-ai/sdk": "^0.20.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
